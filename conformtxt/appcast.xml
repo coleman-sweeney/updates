@@ -3,18 +3,13 @@
   <channel>
     <title>ConformTxt</title>
     <item>
-      <title>ConformTxt 0.6.36</title>
-      <pubDate>Fri, 04 Dec 2026 15:37:51 +0000</pubDate>
-      <sparkle:version>44</sparkle:version>
-      <sparkle:shortVersionString>0.6.36</sparkle:shortVersionString>
+      <title>ConformTxt 0.6.37</title>
+      <pubDate>Fri, 04 Dec 2026 17:36:53 +0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.6.37</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[- Settings are rebuilt the way the Mac's own are, in light and dark and with any accent color: Shortcut is a pop-up (with "Customize…" for a shortcut of your own), and Excluded apps opens a list with + and − ("Edit…").
-- The On switch is the first row of Settings.
-- The name is written Conform.txt everywhere you read it.
-- A numbered or bulleted list keeps its numbers and bullets when it has to be pasted as plain text.
-- No stray space is left at the end of a heading, a list item or a table cell.
-- When Conform.txt hasn't been given permission yet, Settings and the drop-down say so the same way, and "Allow…" takes you straight to the right page in System Settings.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.36.dmg" type="application/octet-stream" sparkle:edSignature="kmIzHoA4aMVxcYqx9qHlBMYcRi8WBKTOegkIiB1VtbHV3xtSiiHbPNNAip57xW9sMqjeYHHcFhg8iVF2DvJuAQ==" length="4057872"/>
+      <description sparkle:format="markdown"><![CDATA[- In Settings, the wordmark sits half a point higher, where the Mac's own Settings windows start.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.37.dmg" type="application/octet-stream" sparkle:edSignature="HP82LZf8tzCzklhzYdGBK+BvGWU/qlqYuVxgUBLz7tcUk0QvriLC0mlIlei2CF5MeeGe9HQCGY4uF9wE9D83DQ==" length="4065589"/>
     </item>
   </channel>
 </rss>
