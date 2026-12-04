@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>MirrorCam</title>
+    <title>Mirror.cam</title>
     <item>
-      <title>MirrorCam 1.4.9</title>
-      <pubDate>Fri, 04 Dec 2026 17:50:24 +0000</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.4.9</sparkle:shortVersionString>
+      <title>Mirror.cam 1.4.10</title>
+      <pubDate>Fri, 04 Dec 2026 18:23:44 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.4.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[- Settings is rebuilt as the Mac's own: a regular window with Apple's boxes, switches and pop-ups. Camera, Edges and the shortcut are pop-ups, and Check for Updates and Send Feedback… are buttons
-- If the camera isn't allowed, the mirror and Settings say so, with an Allow… button that opens the right page in System Settings
-- The name reads Mirror.cam in menus, windows and messages]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.9.dmg" type="application/octet-stream" sparkle:edSignature="UG7tHNli1/7es9hdn4oMK2Srg68iMBdvtfIrqN/PnQNZp6tnC6b/onSOJa1KfC7j+tuG2eVijXMAWklDvoGkCw==" length="3112008"/>
+      <description sparkle:format="markdown"><![CDATA[- The installer, the update windows and the Window menu read Mirror.cam]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.10.dmg" type="application/octet-stream" sparkle:edSignature="CKLIWBMnhWCF1q36DW71F5FNcBBGJcBFCQOUeBaR04+G5o1yDWl8dQtTWN1JwN4KHKqPTY9kMPAXRJvg5v6SAw==" length="3111996"/>
     </item>
   </channel>
 </rss>
