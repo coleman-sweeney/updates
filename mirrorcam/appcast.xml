@@ -3,16 +3,15 @@
   <channel>
     <title>MirrorCam</title>
     <item>
-      <title>MirrorCam 1.4.8</title>
-      <pubDate>Thu, 26 Nov 2026 00:18:10 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.4.8</sparkle:shortVersionString>
+      <title>MirrorCam 1.4.9</title>
+      <pubDate>Fri, 04 Dec 2026 17:50:24 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.4.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[- Full screen: the gray bar no longer drops over the top of the mirror. Pointing at the top of the screen shows the menu bar only; Esc or ⌃⌘F leaves full screen
-- Double-click the top of the window (or Window › Zoom) and it fills the screen; again, and it goes back to the size it was
-- Enhance no longer changes the picture's color, which could turn a room yellow in daylight. It brightens a dim or backlit face, as before
-- Settings matches ConvertExt's point for point, with its rows in two boxes]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.8.dmg" type="application/octet-stream" sparkle:edSignature="F1/Bf6q46v5ZOzAPUseKhkiSyG5AlqiJAZmYiMyw8ii8VHEYp8KUTD5pIvqyGfyAEPNI6S1C4CZmUfcV9UgYCg==" length="3108715"/>
+      <description sparkle:format="markdown"><![CDATA[- Settings is rebuilt as the Mac's own: a regular window with Apple's boxes, switches and pop-ups. Camera, Edges and the shortcut are pop-ups, and Check for Updates and Send Feedback… are buttons
+- If the camera isn't allowed, the mirror and Settings say so, with an Allow… button that opens the right page in System Settings
+- The name reads Mirror.cam in menus, windows and messages]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.9.dmg" type="application/octet-stream" sparkle:edSignature="UG7tHNli1/7es9hdn4oMK2Srg68iMBdvtfIrqN/PnQNZp6tnC6b/onSOJa1KfC7j+tuG2eVijXMAWklDvoGkCw==" length="3112008"/>
     </item>
   </channel>
 </rss>
