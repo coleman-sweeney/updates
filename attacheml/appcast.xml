@@ -3,13 +3,13 @@
   <channel>
     <title>AttachEml</title>
     <item>
-      <title>AttachEml 0.1.2</title>
-      <pubDate>Fri, 04 Dec 2026 17:25:10 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <title>AttachEml 0.1.3</title>
+      <pubDate>Fri, 04 Dec 2026 17:44:48 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 
-      <enclosure url="https://coleman-sweeney.github.io/updates/attacheml/AttachEml-0.1.2.dmg" type="application/octet-stream" sparkle:edSignature="UwvzMmPqEVO6hU5J1kS2vduMkDcsoz+MeV4kkBPF1k9Yro/BcpG2GWBZPA2ADZdJifJwcsusD1S/WsdPlNe2BQ==" length="4880347"/>
+      <enclosure url="https://coleman-sweeney.github.io/updates/attacheml/AttachEml-0.1.3.dmg" type="application/octet-stream" sparkle:edSignature="9LIsxEBZ4m9aI+EGn1DO9U0n51d1hNTN6R8pu5zd5a8F1l/spyA7zIh8VkqcT0F0rv9nGF6gkoWfDvkSbePcDw==" length="4902286"/>
     </item>
   </channel>
 </rss>
