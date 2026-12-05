@@ -3,13 +3,17 @@
   <channel>
     <title>Mirror.cam</title>
     <item>
-      <title>Mirror.cam 1.4.10</title>
-      <pubDate>Fri, 04 Dec 2026 18:23:44 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.4.10</sparkle:shortVersionString>
+      <title>Mirror.cam 1.4.11</title>
+      <pubDate>Sat, 05 Dec 2026 02:36:59 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.4.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[- The installer, the update windows and the Window menu read Mirror.cam]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.10.dmg" type="application/octet-stream" sparkle:edSignature="CKLIWBMnhWCF1q36DW71F5FNcBBGJcBFCQOUeBaR04+G5o1yDWl8dQtTWN1JwN4KHKqPTY9kMPAXRJvg5v6SAw==" length="3111996"/>
+      <description sparkle:format="markdown"><![CDATA[Float on Top is now in the View menu.
+
+Settings, messages, and alerts have clearer wording.
+
+Function keys in a shortcut are shown by name.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.11.dmg" type="application/octet-stream" sparkle:edSignature="OhQt8Dke18HuZiUfNlXVNHSJSc/DUuMAY+Ann23Ie9omM30gWIaK7JlD013xCmoq+EeN/C1kvE3rik8bHTOiAw==" length="3114307"/>
     </item>
   </channel>
 </rss>
