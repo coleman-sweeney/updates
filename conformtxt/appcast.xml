@@ -1,15 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>ConformTxt</title>
+    <title>Conform.txt</title>
     <item>
-      <title>ConformTxt 0.6.37</title>
-      <pubDate>Fri, 04 Dec 2026 17:36:53 +0000</pubDate>
-      <sparkle:version>45</sparkle:version>
-      <sparkle:shortVersionString>0.6.37</sparkle:shortVersionString>
+      <title>Conform.txt 0.6.38</title>
+      <pubDate>Tue, 08 Dec 2026 02:11:19 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.6.38</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[- In Settings, the wordmark sits half a point higher, where the Mac's own Settings windows start.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.37.dmg" type="application/octet-stream" sparkle:edSignature="HP82LZf8tzCzklhzYdGBK+BvGWU/qlqYuVxgUBLz7tcUk0QvriLC0mlIlei2CF5MeeGe9HQCGY4uF9wE9D83DQ==" length="4065589"/>
+      <description sparkle:format="markdown"><![CDATA[- Settings, messages, and alerts have clearer wording.
+- History now shows what was done and what to do next.
+- The installer and update windows now show the name Conform.txt.
+- Closing a window with Command-Q no longer shows a message.
+- Text no longer pastes twice or runs together in lists and tables.
+- Asterisks and underscores in plain text are now kept.
+- Bold and italic text from Microsoft Word and Microsoft Outlook is now kept.
+- The Clipboard is now restored if an app is busy during a paste.
+- Pressing Control-Command-V a second time now pastes the original again.
+- Feedback emails no longer include window titles.
+- The installer and update windows have clearer wording.
+- Custom shortcuts can now use function keys, arrow keys, Space, Return, and Tab.
+- Command-Q, Command-W, and Command-H now work while you set a shortcut.
+- VoiceOver now reads each paste in History as one item.
+- Fixed an issue where History could react to the pointer outside the list.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.38.dmg" type="application/octet-stream" sparkle:edSignature="/6aCbejgcDkCZ/lV7gOrragOZLuK8U/chfh4krFM1ehlH41pnSsNyJ80NissH1YdQI8CCx2YT0kMt9yiiB5CBQ==" length="4092817"/>
     </item>
   </channel>
 </rss>
