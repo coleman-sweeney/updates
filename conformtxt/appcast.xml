@@ -3,27 +3,21 @@
   <channel>
     <title>Conform.txt</title>
     <item>
-      <title>Conform.txt 0.6.38</title>
-      <pubDate>Tue, 08 Dec 2026 02:11:19 +0000</pubDate>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>0.6.38</sparkle:shortVersionString>
+      <title>Conform.txt 0.6.39</title>
+      <pubDate>Wed, 09 Dec 2026 02:24:26 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>0.6.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[- Settings, messages, and alerts have clearer wording.
-- History now shows what was done and what to do next.
-- The installer and update windows now show the name Conform.txt.
-- Closing a window with Command-Q no longer shows a message.
-- Text no longer pastes twice or runs together in lists and tables.
-- Asterisks and underscores in plain text are now kept.
-- Bold and italic text from Microsoft Word and Microsoft Outlook is now kept.
-- The Clipboard is now restored if an app is busy during a paste.
-- Pressing Control-Command-V a second time now pastes the original again.
-- Feedback emails no longer include window titles.
-- The installer and update windows have clearer wording.
-- Custom shortcuts can now use function keys, arrow keys, Space, Return, and Tab.
-- Command-Q, Command-W, and Command-H now work while you set a shortcut.
-- VoiceOver now reads each paste in History as one item.
-- Fixed an issue where History could react to the pointer outside the list.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.38.dmg" type="application/octet-stream" sparkle:edSignature="/6aCbejgcDkCZ/lV7gOrragOZLuK8U/chfh4krFM1ehlH41pnSsNyJ80NissH1YdQI8CCx2YT0kMt9yiiB5CBQ==" length="4092817"/>
+      <description sparkle:format="markdown"><![CDATA[A space between two formatted words is no longer lost.
+
+An extra blank line no longer appears after a list copied from Slack.
+
+Pressing Command-V with an empty Clipboard no longer shows a problem in History.
+
+Quitting during a paste now restores the Clipboard.
+
+Command-Comma now opens Settings.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.39.dmg" type="application/octet-stream" sparkle:edSignature="8vE9P/tE5SCIKmw5CN/p4eytbOPc08fKDKWLGL30KzT9TClEJjo/YDCDIFnxZxpKI2vbuU9iXPyYdVV0R0aXAg==" length="4107557"/>
     </item>
   </channel>
 </rss>
