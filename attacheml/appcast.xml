@@ -1,15 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>AttachEml</title>
+    <title>Attach.eml</title>
     <item>
-      <title>AttachEml 0.1.3</title>
-      <pubDate>Fri, 04 Dec 2026 17:44:48 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <title>Attach.eml 0.1.4</title>
+      <pubDate>Wed, 09 Dec 2026 02:33:41 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-
-      <enclosure url="https://coleman-sweeney.github.io/updates/attacheml/AttachEml-0.1.3.dmg" type="application/octet-stream" sparkle:edSignature="9LIsxEBZ4m9aI+EGn1DO9U0n51d1hNTN6R8pu5zd5a8F1l/spyA7zIh8VkqcT0F0rv9nGF6gkoWfDvkSbePcDw==" length="4902286"/>
+      <description sparkle:format="markdown"><![CDATA[- Move Originals to Trash now moves only files you select, never folders.
+- When a file’s location can’t be removed, Attach.eml now asks before compressing it.
+- Notifications for finished jobs now include an Undo button and show how much smaller the file is. They also appear whenever originals are moved to the Trash.
+- Stop now ends any job, and nothing is saved.
+- Jobs waiting for another to finish now appear in Recent, where you can cancel them.
+- The progress window now shows when a job needs a second pass to fit in one email.
+- Undo now moves only the file Attach.eml made to the Trash and lists anything it couldn’t undo.
+- Dropping an empty folder on the menu bar icon now shows a message.
+- Clicking a notification now shows that job’s result.
+- The menu for files dropped on the menu bar icon now opens under the icon after you release them.
+- A folder dropped on the menu bar icon is now compressed as one item named after the folder, as it is in Finder.
+- The installer and update windows now show the name Attach.eml.
+- Settings now shows when the Finder extension is turned on.
+- Performance improvements.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/attacheml/AttachEml-0.1.4.dmg" type="application/octet-stream" sparkle:edSignature="RAExZQqU4OcnabgcrN0W7rXW3sPoTwkfwmtIF0JoHLTvWJXTv+zpV2mr7kZ7Kc4OYIr68Gd1zSqKg26z6hcuAA==" length="5092674"/>
     </item>
   </channel>
 </rss>
