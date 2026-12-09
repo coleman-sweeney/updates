@@ -1,15 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>ConvertExt</title>
+    <title>Convert.ext</title>
     <item>
-      <title>ConvertExt 0.1.15</title>
-      <pubDate>Wed, 25 Nov 2026 20:18:44 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>0.1.15</sparkle:shortVersionString>
+      <title>Convert.ext 0.1.16</title>
+      <pubDate>Wed, 09 Dec 2026 02:36:10 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Settings has a new design that matches the Mac’s own Settings windows.
 
-      <enclosure url="https://coleman-sweeney.github.io/updates/convertext/ConvertExt-0.1.15.dmg" type="application/octet-stream" sparkle:edSignature="8Mb/dBeH+iGwlwNnnugYOQg4UvLZDaiTP9b1nYFQiGGrqhE2d163Sbghrb7YV0JZN1uPg7rmRHCVZGrF1DMlAg==" length="32934769"/>
+Command-Comma now opens Settings from any Convert.ext window.
+
+Updates now install automatically when Convert.ext isn’t busy.
+
+Add music under a video’s sound with +music, or replace its sound with +mix.
+
+Fit a file under a size with +under, such as +under 10mb.
+
+Split a sound into voice and background with +stems.
+
+Images can now be set to an exact size, resolution, quality, or color profile.
+
+Transcripts have a new layout in Word, PDF, RTF, and plain text.
+
+HDR video now stays HDR when its size doesn’t change.
+
+Web pages, emails, Markdown, and SVG files now convert without an internet connection.
+
+The progress window now matches Finder’s.
+
+Undo now leaves a converted file alone if it has changed.
+
+Damaged and unusual files are handled more safely.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/convertext/ConvertExt-0.1.16.dmg" type="application/octet-stream" sparkle:edSignature="E4nOtqPdxceQ6PEI5O6IFG82f5ac18p3JsLhDo11rtdVYa1Fn1AGgJG5ptfz3+UPhUUBK812JOMDREbVV8CUBg==" length="35035047"/>
     </item>
   </channel>
 </rss>
