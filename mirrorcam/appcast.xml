@@ -3,17 +3,23 @@
   <channel>
     <title>Mirror.cam</title>
     <item>
-      <title>Mirror.cam 1.4.11</title>
-      <pubDate>Sat, 05 Dec 2026 02:36:59 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.4.11</sparkle:shortVersionString>
+      <title>Mirror.cam 1.4.12</title>
+      <pubDate>Wed, 09 Dec 2026 16:07:16 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.4.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[Float on Top is now in the View menu.
+      <description sparkle:format="markdown"><![CDATA[The Allow… button now stays in place after Mirror.cam is hidden or minimized.
 
-Settings, messages, and alerts have clearer wording.
+A camera that stops or is unplugged no longer leaves its last picture on the screen.
 
-Function keys in a shortcut are shown by name.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.11.dmg" type="application/octet-stream" sparkle:edSignature="OhQt8Dke18HuZiUfNlXVNHSJSc/DUuMAY+Ann23Ie9omM30gWIaK7JlD013xCmoq+EeN/C1kvE3rik8bHTOiAw==" length="3114307"/>
+Update windows now open in front of the mirror when Float on Top is on.
+
+Command-Q, Command-W, and Command-H now work while a shortcut is being recorded.
+
+The control panel now works with VoiceOver.
+
+Mirror.cam now uses less power and turns off the camera when the mirror isn’t visible.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.12.dmg" type="application/octet-stream" sparkle:edSignature="QymM8gojT7r92hGlxOv6D+U8/3Cdqi7dTj+fkncMth+Z7i89poaA/8UcP9VeU3ykaBPVKhxaVt325F+Lzyk3AQ==" length="3087725"/>
     </item>
   </channel>
 </rss>
