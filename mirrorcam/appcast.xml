@@ -3,10 +3,10 @@
   <channel>
     <title>Mirror.cam</title>
     <item>
-      <title>Mirror.cam 1.4.12</title>
-      <pubDate>Wed, 09 Dec 2026 16:07:16 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.4.12</sparkle:shortVersionString>
+      <title>Mirror.cam 1.4.13</title>
+      <pubDate>Mon, 14 Dec 2026 03:22:13 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.4.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[The Allow… button now stays in place after Mirror.cam is hidden or minimized.
 
@@ -19,7 +19,7 @@ Command-Q, Command-W, and Command-H now work while a shortcut is being recorded.
 The control panel now works with VoiceOver.
 
 Mirror.cam now uses less power and turns off the camera when the mirror isn’t visible.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.12.dmg" type="application/octet-stream" sparkle:edSignature="QymM8gojT7r92hGlxOv6D+U8/3Cdqi7dTj+fkncMth+Z7i89poaA/8UcP9VeU3ykaBPVKhxaVt325F+Lzyk3AQ==" length="3087725"/>
+      <enclosure url="https://coleman-sweeney.github.io/updates/mirrorcam/MirrorCam-1.4.13.dmg" type="application/octet-stream" sparkle:edSignature="lUSgiliEMQmYrF3WUVW/R1mkQ+frOl+c6Vv2b0QsOBSGIqYoU5UK7n7P76eqsuvIPMiUV5zTgT3b8Eu9xCHXDg==" length="3109642"/>
     </item>
   </channel>
 </rss>
