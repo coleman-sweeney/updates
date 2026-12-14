@@ -3,37 +3,37 @@
   <channel>
     <title>Convert.ext</title>
     <item>
-      <title>Convert.ext 0.1.16</title>
-      <pubDate>Wed, 09 Dec 2026 02:36:10 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
+      <title>Convert.ext 0.1.17</title>
+      <pubDate>Mon, 14 Dec 2026 03:50:39 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[Settings has a new design that matches the Mac’s own Settings windows.
+      <description sparkle:format="markdown"><![CDATA[Converting a Keynote, Pages, or Numbers document that’s already open no longer closes it, so unsaved changes are kept.
 
-Command-Comma now opens Settings from any Convert.ext window.
+If a file is saved again during its conversion, the conversion now stops with a message instead of using the earlier version.
 
-Updates now install automatically when Convert.ext isn’t busy.
+Captions, slates, new mixes, and music now line up correctly when combined with trims, +upres, +smooth, or +isolate.
 
-Add music under a video’s sound with +music, or replace its sound with +mix.
++isolate and +music now keep a video’s other audio tracks and captions.
 
-Fit a file under a size with +under, such as +under 10mb.
+iPhone HDR video now keeps its Dolby Vision information in more cases.
 
-Split a sound into voice and background with +stems.
++2997, +2398, and +5994 now set the frame rate, not the bitrate.
 
-Images can now be set to an exact size, resolution, quality, or color profile.
+Exact sizes like +1080x1920 now come out exactly that size.
 
-Transcripts have a new layout in Word, PDF, RTF, and plain text.
+Specs that can’t be used together, like +under with +surround, now show a message instead of being changed without one.
 
-HDR video now stays HDR when its size doesn’t change.
+Video and audio files that end early, such as partly downloaded files, now stop the conversion instead of making a shorter file.
 
-Web pages, emails, Markdown, and SVG files now convert without an internet connection.
+PDF pages and book chapters that can’t be read now stop the conversion instead of being left out.
 
-The progress window now matches Finder’s.
+Messages, labels, and Help have clearer wording.
 
-Undo now leaves a converted file alone if it has changed.
+The picker now opens faster for files on slow drives and servers.
 
-Damaged and unusual files are handled more safely.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/convertext/ConvertExt-0.1.16.dmg" type="application/octet-stream" sparkle:edSignature="E4nOtqPdxceQ6PEI5O6IFG82f5ac18p3JsLhDo11rtdVYa1Fn1AGgJG5ptfz3+UPhUUBK812JOMDREbVV8CUBg==" length="35035047"/>
+Quitting during a conversion now always puts the file’s name back.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/convertext/ConvertExt-0.1.17.dmg" type="application/octet-stream" sparkle:edSignature="Bid+p3iz05KZUEQGZWI0fpIq6puWkeCnVYAov+EtJv+k5oahmjVOGzy3lWHkulJM6HKUJu8cx9J13bHR7NsJAQ==" length="35168272"/>
     </item>
   </channel>
 </rss>
