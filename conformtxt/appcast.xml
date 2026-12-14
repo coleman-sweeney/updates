@@ -3,21 +3,25 @@
   <channel>
     <title>Conform.txt</title>
     <item>
-      <title>Conform.txt 0.6.39</title>
-      <pubDate>Wed, 09 Dec 2026 02:24:26 +0000</pubDate>
-      <sparkle:version>47</sparkle:version>
-      <sparkle:shortVersionString>0.6.39</sparkle:shortVersionString>
+      <title>Conform.txt 0.6.40</title>
+      <pubDate>Mon, 14 Dec 2026 02:40:36 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.6.40</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[A space between two formatted words is no longer lost.
+      <description sparkle:format="markdown"><![CDATA[Code blocks now keep their line breaks and indentation.
 
-An extra blank line no longer appears after a list copied from Slack.
+Text is no longer left out when pasting from some email layouts.
 
-Pressing Command-V with an empty Clipboard no longer shows a problem in History.
+Hidden text on webpages and in emails no longer appears in a paste.
 
-Quitting during a paste now restores the Clipboard.
+Markdown tables copied with Windows line endings are now formatted.
 
-Command-Comma now opens Settings.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.39.dmg" type="application/octet-stream" sparkle:edSignature="8vE9P/tE5SCIKmw5CN/p4eytbOPc08fKDKWLGL30KzT9TClEJjo/YDCDIFnxZxpKI2vbuU9iXPyYdVV0R0aXAg==" length="4107557"/>
+Long Markdown text now pastes faster.
+
+When Conform.txt is turned off, its custom keyboard shortcut now works as usual in other apps.
+
+Performance improvements.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/conformtxt/ConformTxt-0.6.40.dmg" type="application/octet-stream" sparkle:edSignature="TSL/lj+DrBFzB/Ds996fvYHT8NHnuM9SCJu/fezk/oAvNzRVZXEhUIcphXNsnUq41ouAgPCpHD2TtfUkqrZQBQ==" length="4144456"/>
     </item>
   </channel>
 </rss>
