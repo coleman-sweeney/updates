@@ -3,18 +3,21 @@
   <channel>
     <title>EasySqueezy</title>
     <item>
-      <title>EasySqueezy 1.0.4</title>
-      <pubDate>Sun, 22 Nov 2026 22:59:40 +0000</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>EasySqueezy 0.9.0</title>
+      <pubDate>Tue, 15 Dec 2026 22:32:47 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[### EasySqueezy 1.0.4
+      <description sparkle:format="markdown"><![CDATA[A new icon.
 
-- The current macOS look: on macOS 26 and later, the title bar and window buttons now match Finder and other current apps.
-- A little more room around the edges of the window, matching the Mac's own spacing.
-- Zoom and Bring All to Front in the Window menu, and Services in the app menu, like every Mac app.
-- The About window's credits are easier to read, and Esc closes it.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/easysqueezy/EasySqueezy-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="LHw2WtJVbn0tqFJY/NabWi0CeSQhaSEDGDHK1nuCJSKHu+PALjWEdv/7pAqcqSbI1v3uOfeUAqvrLOBvpSISAg==" length="3328191"/>
+Every choice now opens the Mac’s own pop-up menu, with the current choice checked.
+
+Clearer wording throughout, and plainer messages when a video can’t be squeezed. Copy Details still includes the technical details.
+
+The button that stops a video is now Stop.
+
+Update windows use clearer wording.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/easysqueezy/EasySqueezy-0.9.0.dmg" type="application/octet-stream" sparkle:edSignature="T5MLAq0lbOFEJuWn3tNLCeqaDk9XIbtmjhRZVlNGimdPlQ2P0/lcQctZyCznmeb4R3rOgxluWOS8QxgNb+aDAQ==" length="3488801"/>
     </item>
   </channel>
 </rss>
