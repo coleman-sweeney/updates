@@ -3,18 +3,25 @@
   <channel>
     <title>Attachable</title>
     <item>
-      <title>Attachable 1.0.8</title>
-      <pubDate>Sun, 22 Nov 2026 23:23:03 +0000</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <title>Attachable 0.9.0</title>
+      <pubDate>Tue, 15 Dec 2026 20:08:13 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[### Attachable 1.0.8
+      <description sparkle:format="markdown"><![CDATA[A new icon, in the Mac’s own blue.
 
-- The current macOS look: on macOS 26 and later, the title bar and window buttons now match Finder and other current apps.
-- A little more room around the edges of the window, matching the Mac's own spacing.
-- Zoom and Bring All to Front in the Window menu, like every Mac app.
-- The About window's credits are easier to read, and Esc closes it.]]></description>
-      <enclosure url="https://coleman-sweeney.github.io/updates/attachable/Attachable-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="ygjRc1pegLkUqkTEdpa14b4zdF/RsG6HG9mjidCpbF20IehxaNJDI6TtyNDF4se1oVL56oWu9DtV9PDo1p3QCw==" length="7430102"/>
+The right-click actions are gone. To compress from Finder’s right-click menu, use Attach.eml.
+
+After a file is compressed, Undo moves the compressed file to the Trash and puts back any original that went there.
+
+If you turn on Move Original to Trash, only files you pick one by one go to the Trash. Folders, and the files inside them, always stay where they are.
+
+If the location can’t be removed from a file, Attachable asks before going ahead.
+
+Settings use the Mac’s own pop-up menus, and the wording is clearer throughout.
+
+Many compression fixes, shared with Attach.eml.]]></description>
+      <enclosure url="https://coleman-sweeney.github.io/updates/attachable/Attachable-0.9.0.dmg" type="application/octet-stream" sparkle:edSignature="1Uo3fcKeuUR1MkBv4KJTp56+ER8BzR2LpurC6SIkf0oAUDbVR51UEj1ahwTw4ged3GYHILcPTosap8N9NFxTBw==" length="4533049"/>
     </item>
   </channel>
 </rss>
